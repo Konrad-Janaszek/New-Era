@@ -1,9 +1,9 @@
 # Assembl-Mini: An ARM Playground
 
 ## Project Status
-Version: 0.1
-Status: Early Development
-Language: C++
+Version: 0.1  
+Status: Early Development  
+Language: C++  
 
 ## Project Overview
 Assembl-Mini is a simple educational ARM assembly interpreter. It implements only a small portion of the ARMv5TE architecture to keep it simple to use. I built it because the WebArm emulator my professor used was quite overwhelming at the start. I wanted to build my own tool that is appealing and approachable. Not daunting like WebArm initially was. My goals were to keep it easy to use, implement a simple interface, and have meaningful error messages that help students spot mistakes. I wanted to create an approachable learning environment for new students. 
@@ -31,30 +31,30 @@ To change the assembly program, just go into the program.txt file and write your
 
 ## Example Programs
 All examples assume the registers all start at zero.
-Example 1:
-MOV R0, #5
-MOV R1, #4
-ADD R2, R0, R1
+Example 1:  
+MOV R0, #5  
+MOV R1, #4  
+ADD R2, R0, R1  
 
-Expected results:
-R0: 5 R1: 4 R2: 9 R3: 0
+Expected results:  
+R0: 5 R1: 4 R2: 9 R3: 0  
 
-Example 2:
-MOV R0, #8
-MOV R1, #7
-MUL R2, R0, R1
+Example 2:  
+MOV R0, #8  
+MOV R1, #7  
+MUL R2, R0, R1  
 
-SUB R3, R0, R1
-Expected results:
-R0: 8 R1: 7 R2: 56 R3: 1
+SUB R3, R0, R1  
+Expected results:  
+R0: 8 R1: 7 R2: 56 R3: 1  
 
-Example 3:
-MOV R0, #18
-ADD R1, R0, #12
-MUL R2, R1, #2
+Example 3:  
+MOV R0, #18  
+ADD R1, R0, #12  
+MUL R2, R1, #2  
 
-Expected results:
-R0: 18 R1: 30 R2: 60 R3: 0
+Expected results:  
+R0: 18 R1: 30 R2: 60 R3: 0  
 
 # Error Handling
 •	Tests whether used instruction is valid and supported by Assembl-Mini.

@@ -1,9 +1,9 @@
 Assembl-Mini: An ARM Playground
 
-Project Overview
+##Project Overview
 Assembl-Mini is a simple educational ARM assembly interpreter. It implements only a small portion of the ARMv5TE architecture to keep it simple to use. I built it because the WebArm emulator my professor used was quite overwhelming at the start. I wanted to build my own tool that is appealing and approachable. Not daunting like WebArm initially was. My goals were to keep it easy to use, implement a simple interface, and have meaningful error messages that help students spot mistakes. I wanted to create an approachable learning environment for new students. 
 
-#Current Features
+##Current Features
 Supported ARM instructions:
 •	MOV
 •	ADD

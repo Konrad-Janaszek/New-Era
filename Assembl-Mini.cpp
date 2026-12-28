@@ -95,10 +95,10 @@ int main()
         return 1;
     }
 
-    cout << "R0: " << registers[0].return_value() << endl;
-    cout << "R1: " << registers[1].return_value() << endl;
-    cout << "R2: " << registers[2].return_value() << endl;
-    cout << "R3: " << registers[3].return_value() << endl;
+    // cout << "R0: " << registers[0].return_value() << endl;
+    // cout << "R1: " << registers[1].return_value() << endl;
+    // cout << "R2: " << registers[2].return_value() << endl;
+    // cout << "R3: " << registers[3].return_value() << endl;
 
     vector<string> instructions, destinations, operands1, operands2;
 
@@ -347,7 +347,7 @@ bool test_operands(vector<string> operands)
         }
         
         bool number = is_number(operands[i].substr(1));
-        cout << number << endl;
+        //cout << number << endl;
         if(!number)
         {
             cout << "Error 3: Invalid register: " << operands[i] << endl;

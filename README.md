@@ -1,3 +1,8 @@
+## Project Status
+Version: 0.1
+Status: Early Development
+Language: C++
+
 Assembl-Mini: An ARM Playground
 
 ##Project Overview
